@@ -1,0 +1,135 @@
+.footer {
+  background: linear-gradient(135deg, #1a3c34 0%, #2e7d32 100%);
+  color: white;
+  padding: 60px 0 20px;
+  margin-top: 80px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  color: #a8e6cf;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.brand h3 {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.brand-desc {
+  opacity: 0.9;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.footer-col ul li a:hover {
+  color: #a8e6cf;
+  transform: translateX(5px);
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-link {
+  width: 45px;
+  height: 45px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.social-link:hover {
+  background: #a8e6cf;
+  color: #1a3c34;
+  transform: translateY(-3px) scale(1.1);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 30px;
+  opacity: 0.9;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 0 15px;
+    margin-top: 60px;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+  
+  .brand h3 {
+    justify-content: center;
+  }
+  
+  .social-icons {
+    justify-content: center;
+  }
+  
+  .contact-list li {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-col h3 { font-size: 1.3rem; }
+  .footer-col h4 { font-size: 1.1rem; }
+  .social-link { width: 40px; height: 40px; font-size: 1.1rem; }
+}

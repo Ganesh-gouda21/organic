@@ -1,0 +1,204 @@
+.main-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 9999;
+  background: transparent !important;
+  transition: 0.35s ease;
+}
+
+.main-header.scrolled {
+  background: linear-gradient(135deg, rgba(19, 20, 20, 0.95), rgba(70, 71, 70, 0.779)) !important;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(40, 167, 69, 0.25);
+}
+
+.top-strip {
+  /* background: rgba(88, 90, 89, 0.806) !important; */
+  backdrop-filter: blur(8px);
+  color: rgba(16, 13, 13, 0.95);
+  font-size: 0.9rem;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(228, 237, 228, 0.884);
+  transition: 0.3s ease;
+}
+
+.top-strip.hide {
+  opacity: 0;
+  height: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.navbar {
+  background: transparent !important;
+  padding: 8px 0 !important;
+  transition: 0.3s ease;
+}
+
+.main-header.scrolled .navbar {
+  padding: 6px 0;
+}
+
+.navbar-brand {
+  color: #fff !important;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #af4c4c !important;
+  transform: scale(1.02);
+}
+
+.logo-img {
+  height: 55px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+  transition: 0.3s ease;
+}
+
+.main-header.scrolled .logo-img {
+  height: 45px;
+}
+
+/* Navbar links */
+.nav-link {
+  color: rgba(255, 255, 255, 0.95) !important;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  font-size: 0.92rem;
+  padding: 8px 16px !important;
+  border-radius: 25px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(5px);
+}
+
+.nav-link:hover,
+.nav-item .dropdown-toggle:hover {
+  color: #cafb57 !important;
+  background: rgba(76, 175, 80, 0.15);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(76, 175, 80, 0.3);
+}
+
+/* ===========================
+   DROPDOWN MENU
+=========================== */
+.dropdown-menu {
+  background: rgba(175, 198, 251, 0.655);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(243, 245, 243, 0.929);
+  padding: 12px 0;
+  min-width: 260px;
+  border-radius: 16px;
+  margin-top: 8px;
+  box-shadow: 0 20px 40px rgba(40, 167, 69, 0.2);
+}
+
+.dropdown-item {
+  color: rgba(255, 255, 255, 0.9) !important;
+  padding: 12px 24px;
+  font-weight: 500;
+  border-radius: 12px;
+  margin: 2px 8px;
+  transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background: rgba(76, 175, 80, 0.2) !important;
+  color: #3b14a7 !important;
+  transform: translateX(8px);
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.25);
+}
+
+/* ===========================
+   DESKTOP HOVER DROPDOWN
+=========================== */
+@media (min-width: 992px) {
+  .nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+    animation: slideDown 0.3s ease-out;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+.custom-toggler {
+  border: none;
+  outline: none;
+  padding: 8px;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease;
+}
+
+.custom-toggler:hover {
+  background: rgba(76, 175, 80, 0.2);
+  transform: scale(1.1);
+}
+
+.custom-toggler:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: linear-gradient(135deg, rgba(28, 30, 35, 0.98), rgba(40, 167, 69, 0.2)) !important;
+    backdrop-filter: blur(15px);
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  }
+  
+  .nav-link {
+    color: #fff !important;
+    padding: 12px 20px !important;
+    margin: 4px 0;
+    border-radius: 12px;
+  }
+  
+  .gap-3 {
+    gap: 0.5rem !important;
+  }
+}
+
+/* ===========================
+   RESPONSIVE LOGO & PADDING
+=========================== */
+@media (max-width: 768px) {
+  .logo-img {
+    height: 45px;
+  }
+  
+  .main-header.scrolled .logo-img {
+    height: 38px;
+  }
+}
+
+/* ===========================
+   PERFECT SCROLLBAR SYNC
+=========================== */
+.main-header.scrolled .top-strip {
+  padding: 4px 0;
+}
+
+.main-header.scrolled .top-strip span {
+  font-size: 0.85rem;
+}
